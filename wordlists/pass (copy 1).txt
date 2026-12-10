@@ -1,8 +1,0 @@
-msfadmin
-user
-postgres
-123456
-password
-service
-admin
-batman
